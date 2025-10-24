@@ -17,13 +17,14 @@ export default function Nekosia() {
         setLoading(true);
         setCategory(cat);
 
-        fetch(`${NEKOSIA_API}/api/v1/images/${cat}`)
+        fetch(`${NEKOSIA_API}/${cat}`)
             .then(response => response.json())
             .then(data => {
-                if (data.image) {
+                if (data.results && data.results.length > 0) {
+                    const result = data.results[0];
                     setImage({
-                        url: data.image.file.url,
-                        artist: data.image.artist || 'Unknown'
+                        url: result.url,
+                        artist: result.artist_name || result.source_url || 'Unknown'
                     });
                 }
                 setLoading(false);
