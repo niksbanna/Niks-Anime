@@ -7,8 +7,8 @@ export const JIKAN_API = 'https://api.jikan.moe/v4';
 // Trace.moe API - Anime scene search
 export const TRACE_MOE_API = 'https://api.trace.moe';
 
-// Nekosia API - Anime images
-export const NEKOSIA_API = 'https://api.nekosia.cat';
+// Nekos.best API - Anime images (replacement for nekosia.cat which is down)
+export const NEKOSIA_API = 'https://nekos.best/api/v2';
 
 // Multiple API endpoints for anime content using waifu.it
 export const WAIFU_API = {

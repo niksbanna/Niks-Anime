@@ -1,4 +1,4 @@
-  @import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single&display=swap');
 * {
   margin: 0;
   padding: 0;
@@ -6,7 +6,7 @@
 }
 
 body {
-  font-family: 'Bangers', cursive;  
+  font-family: 'Bitcount Grid Single', monospace;  
   background: rgb(238,174,202);
   background: radial-gradient(circle, rgba(238,174,202,1) 0%, rgba(148,187,233,1) 100%);
   min-height: 100vh;
@@ -67,7 +67,7 @@ body {
   padding: 8px 16px;
   border-radius: 20px;
   cursor: pointer;
-  font-family: 'Bangers', cursive;
+  font-family: 'Bitcount Grid Single', monospace;
   font-size: 14px;
   transition: all 0.3s ease;
 }
